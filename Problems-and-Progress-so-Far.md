@@ -6,4 +6,4 @@ As stated in the Stm32 page I had some issues with the toolchain I had originall
 More problems come from my current calibration and reading methods. The calibration makes the sensor readings a whole lot better however there is still room for improvement. The sensor reading themselves are still in their raw form and the math I tried to develop from my reference materials isn't quite working out. I will therefore try to learn how to do the math properly for pitch, roll, and yaw, which are much better measurements to feed into a flight controller system.
 
 
-# ======================================= UPDATE ======================================= 
+# ======== UPDATE ========
