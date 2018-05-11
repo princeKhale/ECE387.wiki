@@ -7,3 +7,8 @@ More problems come from my current calibration and reading methods. The calibrat
 
 
 # ======== UPDATE ========
+This is an update on the progress and the multitudes of issues I've had with this project. I unfortunately did not get a fully functioning drone, I also could not get the magnetometer working. 
+
+
+## Magnetometer Issues
+This was a simple issue of improper shielding, as the accelerator/gyroscope/magnetometer combo was quite exposed. The motors I used are quite powerful and draw a lot of current therefore they generate great amounts of electromagnetic interference. 
