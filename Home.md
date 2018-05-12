@@ -6,4 +6,4 @@ Well it's been a full semester and it has been quite the ride with this project.
 
 
 ![Top View](https://github.com/princeKhale/ECE387/blob/master/References/Coptor%20Images/Top_View.jpg)\
-* Top view of the drone *
+*Top view of the drone*
