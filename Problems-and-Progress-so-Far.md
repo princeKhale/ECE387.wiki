@@ -11,4 +11,4 @@ This is an update on the progress and the multitudes of issues I've had with thi
 
 
 #### Magnetometer Issues
-This was a simple issue of improper shielding, as the accelerator/gyroscope/magnetometer combo was quite exposed. The motors I used are quite powerful and draw a lot of current therefore they generate great amounts of electromagnetic interference. 
+This was a simple issue of improper shielding, as the accelerator/gyroscope/magnetometer combo was quite exposed. The motors I used are quite powerful and draw a lot of current therefore they generate great amounts of electromagnetic interference. This makes using the magnetometer very difficult though eventually one could compensate for the disturbances. 
