@@ -8,5 +8,5 @@ Here we have a picture of a basic digital BLDC ESC. The motor is
 
 
 
-
+[[ECE387/References/ESC's/arduino-sensorless-brushless-dc-motor-control-diy-esc-1024x708.png | ALT TEXT]]
 *Source* https://simple-circuit.com/arduino-sensorless-bldc-motor-controller-esc/
