@@ -4,7 +4,7 @@
 An ESC (Electronic Speed Controller) is a circuit that manages BLDC (Brushless D.C.) motors. These controllers can either be purely analog or have digital components. 
 
 
-Here we have a picture of a basic digital BLDC ESC. The motor is 
+Here we have a picture of a basic digital BLDC ESC. The motor is a sensorless BLDC, more on this later. Despite being called a DC motor a BLDC actually runs on three phase AC power. 
 
 
 
