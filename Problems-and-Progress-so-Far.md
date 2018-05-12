@@ -14,3 +14,9 @@ This is an update on the progress and the multitudes of issues I've had with thi
 
 #### Magnetometer Issues
 This was a simple issue of improper shielding, as the accelerator/gyroscope/magnetometer combo was quite exposed. The motors I used are quite powerful and draw a lot of current therefore they generate great amounts of electromagnetic interference. This makes using the magnetometer very difficult though eventually one could compensate for the disturbances. 
+
+#### More on Mbed
+Mbed OS is a very intuitive platform to use and develop for. It helps add a layer of abstraction to most of the system and offers many great features and libraries. This all comes at a cost however as this layer of abstraction can hinder any attempts at debugging lower level issues. That's where the real issues of my endeavor lie. In order to control the ESC's precise PWM signals must be generated at a certain pulse width and frequencey to adhere to protocols. The ESC's I use come with firmware flashed on the microcontroller of the ESC and therefore only listen to certain protocols. These protocols are open source material and can therefore be mimicked but using the pwmOut library of Mbed has proven to have inconsistent results at best. If I were to continue this project I feel that the use of the LL drivers that deal with the PWM registers directly. 
+
+#### Moving Forward and Looking back
+Looking back I have learned a lot this semester in Embedded Systems, I've also re-honed some of my previous skills. I feel that I've gotten much better at soldering and that my C/C++ understanding as been improved. All in all I had fun with this project and look forward to continuing it in the summer maybe or senior design with the hopes of reaching my final goals.   
