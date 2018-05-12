@@ -11,6 +11,10 @@ More problems come from my current calibration and reading methods. The calibrat
 # Final
 This is an update on the progress and the multitudes of issues I've had with this project. I unfortunately did not get a fully functioning drone, I also could not get the magnetometer working. 
 
+#### Size Issues
+As can be seen on my home page [here](Home), my microcontroller board takes up a lot of space. This forced me to put my battery on the inside of the drone frame which caused many routing issues. The power distribution board is suppose to be in the center of the frame so cables have a relatively same run length. But as can be seen below the battery is preventing that and thus some power lines are way longer than they need to be. This adds extra weight and makes for a more messy look. 
+![Side View](https://github.com/princeKhale/ECE387/blob/master/References/Coptor%20Images/Side_View.jpg)
+
 
 #### Magnetometer Issues
 This was a simple issue of improper shielding, as the accelerator/gyroscope/magnetometer combo was quite exposed. The motors I used are quite powerful and draw a lot of current therefore they generate great amounts of electromagnetic interference. This makes using the magnetometer very difficult though eventually one could compensate for the disturbances. 
